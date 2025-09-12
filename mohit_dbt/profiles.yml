@@ -1,0 +1,11 @@
+mohit_dbt:
+  outputs:
+    dev:
+      catalog: dbt_tut
+      host: dbc-4e8194e0-7f7d.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/7f864c5e43984b6f
+      schema: default
+      threads: 1
+      token: dapi3e5394bcfdf7fd84115356cc4e3d6fea
+      type: databricks
+  target: dev
