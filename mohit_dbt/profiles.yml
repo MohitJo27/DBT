@@ -1,0 +1,19 @@
+mohit_dbt:
+  outputs:
+    dev:
+      catalog: dbt_tut
+      host: dbc-4e8194e0-7f7d.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/7f864c5e43984b6f
+      schema: default
+      threads: 1
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      type: databricks
+    prod:
+      catalog: dbt_tut_prod
+      host: dbc-4e8194e0-7f7d.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/7f864c5e43984b6f
+      schema: default
+      threads: 1
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      type: databricks
+  target: dev
